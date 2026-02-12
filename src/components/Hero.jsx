@@ -38,7 +38,7 @@ const Hero = () => {
           start:"top top",
           end:"bottom top",
           scrub:true,
-        }
+        } 
       })
       .to(".right-leaf",{y:200},0)
       .to(".left-leaf",{y:-200},0)
@@ -72,7 +72,6 @@ const Hero = () => {
       src="/images/hero-left-leaf.png" 
       alt="left-leaf"
       className="left-leaf" />
-
       <img
       src="/images/hero-right-leaf.png" 
       alt="right-leaf"
